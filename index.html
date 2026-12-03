@@ -1,0 +1,1069 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="The Lex-Warrier – Online Law Journal. Legal news, research, case briefs and legal education.">
+<title>The Lex-Warrier | Online Law Journal</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+:root {
+  --navy:#142b40;
+  --navy2:#1c3a52;
+  --gold:#c39b54;
+  --paper:#f7f6f2;
+  --white:#fff;
+  --text:#252c33;
+  --muted:#747d85;
+  --line:#e5e3dc;
+}
+
+* {margin:0;padding:0;box-sizing:border-box}
+
+html {scroll-behavior:smooth;scroll-padding-top:100px}
+
+body {
+  background:var(--paper);
+  color:var(--text);
+  font-family:'DM Sans',sans-serif;
+  line-height:1.7;
+}
+
+a {text-decoration:none;color:inherit}
+
+button,input {font:inherit}
+
+.container {
+  width:min(1200px,92%);
+  margin:auto;
+}
+
+.topbar {
+  background:var(--navy);
+  color:#d8e1e8;
+  padding:7px 0;
+  font-size:11px;
+}
+
+.topbar-inner {
+  display:flex;
+  justify-content:space-between;
+  gap:15px;
+}
+
+.topbar a:hover {color:var(--gold)}
+
+.masthead {
+  background:white;
+  text-align:center;
+  padding:30px 15px 23px;
+}
+
+.masthead h1 {
+  font-family:'Playfair Display',serif;
+  color:var(--navy);
+  font-size:clamp(34px,5vw,54px);
+  letter-spacing:2px;
+  line-height:1.2;
+}
+
+.masthead p {
+  color:var(--muted);
+  font-size:11px;
+  letter-spacing:3px;
+  margin-top:9px;
+}
+
+.masthead .tagline {
+  font-family:'Playfair Display',serif;
+  font-style:italic;
+  letter-spacing:0;
+  font-size:14px;
+  margin-top:10px;
+}
+
+.navbar {
+  background:var(--navy);
+  color:white;
+  position:sticky;
+  top:0;
+  z-index:100;
+}
+
+.nav-inner {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  min-height:54px;
+}
+
+.nav-links {
+  display:flex;
+  align-items:center;
+  gap:0;
+  list-style:none;
+}
+
+.nav-links a {
+  display:block;
+  padding:15px 17px;
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.6px;
+  transition:.2s;
+}
+
+.nav-links a:hover {
+  background:var(--navy2);
+  color:var(--gold);
+}
+
+.menu-btn {
+  display:none;
+  background:none;
+  border:0;
+  color:white;
+  font-size:24px;
+  cursor:pointer;
+}
+
+.search-area {
+  background:#eceae4;
+  padding:13px 0;
+}
+
+.search-box {
+  display:flex;
+  max-width:570px;
+  margin:auto;
+}
+
+.search-box input {
+  flex:1;
+  min-width:0;
+  padding:11px 15px;
+  border:1px solid #d9d6cd;
+  background:white;
+  outline:none;
+}
+
+.search-box button {
+  border:0;
+  background:var(--gold);
+  color:white;
+  padding:0 22px;
+  cursor:pointer;
+  font-weight:700;
+}
+
+.hero {
+  background:linear-gradient(110deg,#142b40,#29465a);
+  color:white;
+  padding:55px 0;
+}
+
+.hero-grid {
+  display:grid;
+  grid-template-columns:1.5fr .7fr;
+  gap:45px;
+  align-items:center;
+}
+
+.label {
+  display:inline-block;
+  background:var(--gold);
+  color:white;
+  padding:4px 10px;
+  font-size:10px;
+  letter-spacing:1.3px;
+  font-weight:700;
+  text-transform:uppercase;
+}
+
+.hero h2 {
+  font-family:'Playfair Display',serif;
+  font-size:clamp(30px,4vw,46px);
+  line-height:1.25;
+  margin:18px 0;
+}
+
+.hero p {
+  color:#d1dce4;
+  font-size:14px;
+  max-width:660px;
+}
+
+.hero-meta {
+  font-size:11px;
+  color:#b9cbd6;
+  margin-top:20px;
+}
+
+.hero-image {
+  min-height:240px;
+  background:
+    linear-gradient(#10243850,#10243850),
+    url('https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=80')
+    center/cover;
+  border:5px solid #ffffff20;
+}
+
+.btn {
+  display:inline-block;
+  margin-top:22px;
+  background:var(--gold);
+  color:white;
+  padding:11px 19px;
+  font-size:11px;
+  font-weight:700;
+}
+
+.btn:hover {background:#a87f3e}
+
+main {padding:38px 0 70px}
+
+.section-heading {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  border-bottom:2px solid var(--navy);
+  margin-bottom:22px;
+  padding-bottom:9px;
+}
+
+.section-heading h2 {
+  font-family:'Playfair Display',serif;
+  font-size:23px;
+  color:var(--navy);
+}
+
+.section-heading a {
+  font-size:11px;
+  color:var(--gold);
+  font-weight:700;
+}
+
+.content-layout {
+  display:grid;
+  grid-template-columns:minmax(0,1fr) 310px;
+  gap:35px;
+}
+
+.news-grid {
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:17px;
+}
+
+.article-card {
+  background:white;
+  border:1px solid var(--line);
+  padding:21px;
+  transition:.25s;
+}
+
+.article-card:hover {
+  box-shadow:0 5px 18px #142b4010;
+  transform:translateY(-3px);
+}
+
+.category {
+  color:#a77c37;
+  font-size:10px;
+  text-transform:uppercase;
+  letter-spacing:1.2px;
+  font-weight:700;
+}
+
+.article-card h3 {
+  font-family:'Playfair Display',serif;
+  color:var(--navy);
+  font-size:19px;
+  line-height:1.4;
+  margin:10px 0;
+}
+
+.article-card p {
+  color:var(--muted);
+  font-size:12px;
+}
+
+.article-meta {
+  display:flex;
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:8px;
+  color:#8b9297;
+  font-size:10px;
+  border-top:1px solid var(--line);
+  margin-top:15px;
+  padding-top:12px;
+}
+
+.read-more {
+  display:inline-block;
+  margin-top:13px;
+  color:var(--navy2);
+  font-size:11px;
+  font-weight:700;
+}
+
+.read-more:hover {color:var(--gold)}
+
+.sidebar-section {
+  background:white;
+  padding:21px;
+  border:1px solid var(--line);
+  margin-bottom:22px;
+}
+
+.sidebar-title {
+  font-family:'Playfair Display',serif;
+  color:var(--navy);
+  font-size:20px;
+  border-bottom:2px solid var(--gold);
+  padding-bottom:10px;
+  margin-bottom:15px;
+}
+
+.trending-item {
+  display:flex;
+  gap:12px;
+  padding:12px 0;
+  border-bottom:1px solid var(--line);
+}
+
+.trending-item:last-child {border:0}
+
+.rank {
+  font-family:'Playfair Display',serif;
+  color:var(--gold);
+  font-size:24px;
+}
+
+.trending-item a {
+  color:var(--navy);
+  font-family:'Playfair Display',serif;
+  font-size:14px;
+  line-height:1.4;
+}
+
+.trending-item a:hover {color:var(--gold)}
+
+.category-list {
+  list-style:none;
+}
+
+.category-list li {
+  border-bottom:1px solid var(--line);
+}
+
+.category-list a {
+  display:flex;
+  justify-content:space-between;
+  padding:10px 0;
+  font-size:12px;
+  color:var(--text);
+}
+
+.category-list a:hover {color:var(--gold)}
+
+.featured-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:17px;
+}
+
+.featured-card {
+  background:white;
+  padding:23px;
+  border-bottom:3px solid var(--gold);
+}
+
+.featured-card h3 {
+  font-family:'Playfair Display',serif;
+  font-size:18px;
+  color:var(--navy);
+  margin:12px 0;
+}
+
+.featured-card p {
+  font-size:12px;
+  color:var(--muted);
+}
+
+.article-list {
+  background:white;
+  border:1px solid var(--line);
+}
+
+.list-item {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  padding:16px 20px;
+  border-bottom:1px solid var(--line);
+}
+
+.list-item:last-child {border:0}
+
+.list-item a {
+  color:var(--navy);
+  font-family:'Playfair Display',serif;
+  font-size:16px;
+}
+
+.list-item a:hover {color:var(--gold)}
+
+.list-item span {
+  white-space:nowrap;
+  color:var(--muted);
+  font-size:10px;
+}
+
+.filter-buttons {
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  margin-bottom:20px;
+}
+
+.filter-buttons button {
+  background:white;
+  border:1px solid var(--line);
+  color:var(--navy);
+  padding:8px 13px;
+  font-size:11px;
+  cursor:pointer;
+}
+
+.filter-buttons button.active,
+.filter-buttons button:hover {
+  background:var(--navy);
+  color:white;
+}
+
+.empty {
+  display:none;
+  padding:20px;
+  text-align:center;
+  color:var(--muted);
+}
+
+.newsletter {
+  background:var(--navy);
+  color:white;
+  text-align:center;
+  padding:48px 20px;
+  margin-top:50px;
+}
+
+.newsletter h2 {
+  font-family:'Playfair Display',serif;
+  font-size:29px;
+}
+
+.newsletter p {
+  font-size:12px;
+  color:#c5d0d8;
+  margin:10px 0 20px;
+}
+
+.newsletter form {
+  display:flex;
+  max-width:480px;
+  margin:auto;
+}
+
+.newsletter input {
+  flex:1;
+  min-width:0;
+  padding:13px;
+  border:0;
+}
+
+.newsletter button {
+  background:var(--gold);
+  border:0;
+  color:white;
+  padding:0 20px;
+  cursor:pointer;
+  font-weight:700;
+}
+
+.footer {
+  background:#0d1d2b;
+  color:white;
+  padding:45px 0 20px;
+}
+
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.5fr 1fr 1fr;
+  gap:40px;
+}
+
+.footer h3 {
+  font-family:'Playfair Display',serif;
+  font-size:20px;
+  margin-bottom:14px;
+}
+
+.footer p,.footer a {
+  font-size:12px;
+  color:#bdc8d0;
+}
+
+.footer a:hover {color:var(--gold)}
+
+.footer ul {
+  list-style:none;
+}
+
+.footer li {margin-bottom:8px}
+
+.copyright {
+  text-align:center;
+  border-top:1px solid #ffffff20;
+  padding-top:20px;
+  margin-top:35px;
+  font-size:10px;
+  color:#9fadb7;
+}
+
+@media(max-width:900px) {
+  .nav-inner {justify-content:flex-end;position:relative}
+  .menu-btn {display:block;padding:10px 0}
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:54px;
+    left:0;
+    width:100%;
+    background:var(--navy);
+    flex-direction:column;
+    align-items:stretch;
+  }
+  .nav-links.active {display:flex}
+  .nav-links a {padding:12px 20px}
+  .content-layout {grid-template-columns:1fr}
+  .sidebar {display:grid;grid-template-columns:1fr 1fr;gap:15px}
+}
+
+@media(max-width:600px) {
+  .topbar-inner {flex-direction:column;gap:2px}
+  .hero-grid {grid-template-columns:1fr}
+  .hero-image {min-height:190px}
+  .news-grid,.featured-grid {grid-template-columns:1fr}
+  .sidebar,.footer-grid {grid-template-columns:1fr}
+  .list-item {align-items:flex-start;flex-direction:column}
+  .newsletter form {flex-direction:column;gap:8px}
+  .newsletter button {padding:12px}
+}
+</style>
+</head>
+
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="container topbar-inner">
+    <span id="today">THE LEX-WARRIER | ONLINE LAW JOURNAL</span>
+    <span>E-ISSN: 2319-8338 |
+      <a href="https://lex-warrier.in/" target="_blank">Official Website ↗</a>
+    </span>
+  </div>
+</div>
+
+<!-- MASTHEAD -->
+<header class="masthead">
+  <h1>THE LEX-WARRIER</h1>
+  <p>ONLINE LAW JOURNAL · E-ISSN 2319-8338</p>
+  <p class="tagline">Law · Justice · Research · Legal Education</p>
+</header>
+
+<!-- NAVIGATION -->
+<nav class="navbar">
+  <div class="container nav-inner">
+    <button class="menu-btn" onclick="toggleMenu()">☰ MENU</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home">HOME</a></li>
+      <li><a href="#latest">LATEST</a></li>
+      <li><a href="#featured">FEATURED</a></li>
+      <li><a href="#research">RESEARCH</a></li>
+      <li><a href="#briefcase">BRIEF CASE</a></li>
+      <li><a href="#contracts">CONTRACT DRAFTING</a></li>
+      <li><a href="#blog">BLOG</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- SEARCH -->
+<div class="search-area">
+  <div class="container">
+    <form class="search-box" onsubmit="searchArticles(event)">
+      <input type="search" id="globalSearch"
+        placeholder="Search legal articles, research, case briefs...">
+      <button type="submit">SEARCH</button>
+    </form>
+  </div>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="container hero-grid">
+    <div>
+      <span class="label">LATEST LEGAL UPDATE</span>
+      <h2>CPSE Employees and Central Government Civil Servants: A Fundamental Distinction</h2>
+      <p>
+        Understand the legal distinction between employees of
+        Central Public Sector Enterprises and Central Government
+        civil servants, including the implications for disciplinary
+        authority, constitutional safeguards and service conditions.
+      </p>
+      <div class="hero-meta">BY VISHNU S. WARRIER · DECEMBER 3, 2026</div>
+      <a class="btn"
+        href="https://lex-warrier.in/cpse-employees-vs-central-government-civil-servants.html"
+        target="_blank">READ FULL ARTICLE →</a>
+    </div>
+    <div class="hero-image"></div>
+  </div>
+</header>
+
+<main class="container">
+
+<!-- LATEST + SIDEBAR -->
+<div class="content-layout" id="latest">
+
+  <div>
+    <div class="section-heading">
+      <h2>What's New</h2>
+      <a href="https://lex-warrier.in/" target="_blank">VIEW ALL →</a>
+    </div>
+
+    <div class="news-grid">
+
+      <article class="article-card" data-category="procedural">
+        <span class="category">PROCEDURAL LAW</span>
+        <h3>CPSE employees and Central Government Civil Servants: A fundamental distinction</h3>
+        <p>Explore the constitutional and service-law distinction between public-sector employees and civil servants.</p>
+        <div class="article-meta"><span>Vishnu S. Warrier</span><span>03 Dec 2026</span></div>
+        <a class="read-more" target="_blank"
+        href="https://lex-warrier.in/cpse-employees-vs-central-government-civil-servants.html">READ ARTICLE →</a>
+      </article>
+
+      <article class="article-card" data-category="procedural">
+        <span class="category">PROCEDURAL LAW</span>
+        <h3>Why disciplinary proceedings in CPSEs require a distinct legal approach</h3>
+        <p>An overview of the legal framework governing disciplinary proceedings in Central Public Sector Enterprises.</p>
+        <div class="article-meta"><span>Vishnu S. Warrier</span><span>02 Dec 2026</span></div>
+        <a class="read-more" target="_blank"
+        href="https://lex-warrier.in/disciplinary-proceedings-in-cpses-legal-approach.html">READ ARTICLE →</a>
+      </article>
+
+      <article class="article-card" data-category="procedural">
+        <span class="category">PROCEDURAL LAW</span>
+        <h3>Nature and legal status of central public sector enterprises</h3>
+        <p>Understanding the legal identity and institutional status of central public sector enterprises.</p>
+        <div class="article-meta"><span>Vishnu S. Warrier</span><span>01 Dec 2026</span></div>
+        <a class="read-more" target="_blank"
+        href="https://lex-warrier.in/">VISIT JOURNAL →</a>
+      </article>
+
+      <article class="article-card" data-category="blog">
+        <span class="category">BLOG</span>
+        <h3>Strategic Imperative of Intellectual Property Management</h3>
+        <p>Explore the role of intellectual property management in contemporary organisations and innovation.</p>
+        <div class="article-meta"><span>Vishnu S. Warrier</span><span>18 Jan 2024</span></div>
+        <a class="read-more" target="_blank"
+        href="https://lex-warrier.in/">VISIT JOURNAL →</a>
+      </article>
+
+      <article class="article-card" data-category="blog">
+        <span class="category">BLOG</span>
+        <h3>Religious Freedom and Secularism: Striking a Balance in a Diverse Nation</h3>
+        <p>A discussion of religious freedom and secularism in the context of India's constitutional framework.</p>
+        <div class="article-meta"><span>Vishnu S. Warrier</span><span>04 Jul 2023</span></div>
+        <a class="read-more" target="_blank"
+        href="https://lex-warrier.in/">VISIT JOURNAL →</a>
+      </article>
+
+    </div>
+
+    <div class="empty" id="noResults">No matching articles found.</div>
+  </div>
+
+  <!-- SIDEBAR -->
+  <aside class="sidebar">
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">Trending Stories</h3>
+
+      <div class="trending-item">
+        <span class="rank">01</span>
+        <a target="_blank" href="https://lex-warrier.in/technology-in-litigation-management-tools-and-best-practices.html">
+          Leveraging Technology in Litigation Management: Tools and Best Practices
+        </a>
+      </div>
+
+      <div class="trending-item">
+        <span class="rank">02</span>
+        <a target="_blank" href="https://lex-warrier.in/">
+          Drafting Enforceable Contracts: Key Elements and Essential Considerations
+        </a>
+      </div>
+
+      <div class="trending-item">
+        <span class="rank">03</span>
+        <a target="_blank" href="https://lex-warrier.in/">
+          Networking Strategies for Legal Professionals
+        </a>
+      </div>
+
+      <div class="trending-item">
+        <span class="rank">04</span>
+        <a target="_blank" href="https://lex-warrier.in/">
+          Effective Communication in Litigation
+        </a>
+      </div>
+
+      <div class="trending-item">
+        <span class="rank">05</span>
+        <a target="_blank" href="https://lex-warrier.in/">
+          Contract Drafting in a Digital Era
+        </a>
+      </div>
+    </div>
+
+    <div class="sidebar-section">
+      <h3 class="sidebar-title">Explore Categories</h3>
+      <ul class="category-list">
+        <li><a href="#latest">Latest Articles <span>→</span></a></li>
+        <li><a href="#featured">Featured Stories <span>→</span></a></li>
+        <li><a href="#research">Legal Research <span>→</span></a></li>
+        <li><a href="#briefcase">Brief Case <span>→</span></a></li>
+        <li><a href="#contracts">Contract Drafting <span>→</span></a></li>
+        <li><a href="#blog">Legal Blog <span>→</span></a></li>
+      </ul>
+    </div>
+
+  </aside>
+</div>
+
+<!-- FEATURED -->
+<section id="featured" style="margin-top:55px">
+  <div class="section-heading">
+    <h2>Featured Stories</h2>
+    <span class="category">LEGAL EDUCATION</span>
+  </div>
+
+  <div class="featured-grid">
+
+    <article class="featured-card">
+      <span class="category">PEDAGOGY</span>
+      <h3>Mooting Matters: Strategies to Incorporate Advocacy Skills in Everyday Legal Education</h3>
+      <p>Strategies for integrating advocacy skills into legal education and classroom practice.</p>
+      <div class="article-meta"><span>Vishnu S. Warrier</span><span>19 Jun 2022</span></div>
+      <a class="read-more" target="_blank"
+      href="https://lex-warrier.in/mooting-matters-strategies-to-incorporate-advocacy-skills-in-everyday-legal-education.html">READ MORE →</a>
+    </article>
+
+    <article class="featured-card">
+      <span class="category">PEDAGOGY</span>
+      <h3>Teaching Tomorrow's Lawyers: Innovative Pedagogies in Indian Law Schools</h3>
+      <p>Innovative approaches to legal education and the development of future legal professionals.</p>
+      <div class="article-meta"><span>Vishnu S. Warrier</span><span>22 May 2022</span></div>
+      <a class="read-more" target="_blank"
+      href="https://lex-warrier.in/">READ MORE →</a>
+    </article>
+
+    <article class="featured-card">
+      <span class="category">PEDAGOGY</span>
+      <h3>Training Legal Minds: How Clinical Legal Education is Shaping Future Advocates</h3>
+      <p>Understanding the importance of experiential learning in legal education.</p>
+      <div class="article-meta"><span>Vishnu S. Warrier</span><span>24 Apr 2022</span></div>
+      <a class="read-more" target="_blank"
+      href="https://lex-warrier.in/">READ MORE →</a>
+    </article>
+
+  </div>
+</section>
+
+<!-- RESEARCH -->
+<section id="research" style="margin-top:55px">
+  <div class="section-heading">
+    <h2>Research & Legal Scholarship</h2>
+  </div>
+
+  <div class="article-list">
+
+    <div class="list-item">
+      <a target="_blank" href="https://lex-warrier.in/avoiding-plagiarism-in-legal-research.html">
+        Ethics in Legal Research: Avoiding Plagiarism and Ensuring Academic Integrity
+      </a>
+      <span>02 NOV 2022</span>
+    </div>
+
+    <div class="list-item">
+      <a target="_blank" href="https://lex-warrier.in/">
+        Analyzing and Evaluating Legal Sources
+      </a>
+      <span>06 OCT 2022</span>
+    </div>
+
+    <div class="list-item">
+      <a target="_blank" href="https://lex-warrier.in/">
+        Citation Management: Organizing and Citing Sources in Legal Research
+      </a>
+      <span>04 SEP 2022</span>
+    </div>
+
+    <div class="list-item">
+      <a target="_blank" href="https://lex-warrier.in/">
+        Researching International and Comparative Law
+      </a>
+      <span>12 AUG 2022</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- BRIEF CASE -->
+<section id="briefcase" style="margin-top:55px">
+  <div class="section-heading">
+    <h2>Brief Case</h2>
+    <span class="category">CASE ANALYSIS</span>
+  </div>
+
+  <div class="featured-grid">
+
+    <article class="featured-card">
+      <span class="category">INTELLECTUAL PROPERTY</span>
+      <h3>Impact of Patent Expiration on Royalty Agreement</h3>
+      <p>Exploring the relationship between patent rights and royalty arrangements.</p>
+      <div class="article-meta"><span>Vishnu S. Warrier</span><span>06 Aug 2022</span></div>
+      <a class="read-more" target="_blank"
+      href="https://lex-warrier.in/">READ MORE →</a>
+    </article>
+
+    <article class="featured-card">
+      <span class="category">PATENT LAW</span>
+      <h3>Limitations on Royalties Beyond Patent Expiration</h3>
+      <p>Legal considerations concerning royalty obligations after patent expiry.</p>
+      <div class="article-meta"><span>Vishnu S. Warrier</span><span>08 Jul 2022</span></div>
+      <a class="read-more" target="_blank"
+      href="https://lex-warrier.in/">READ MORE →</a>
+    </article>
+
+    <article class="featured-card">
+      <span class="category">SOFTWARE PATENTS</span>
+      <h3>Software Patents: Is Implementing an Abstract Idea through Software Patentable?</h3>
+      <p>An exploration of patentability issues involving software and abstract ideas.</p>
+      <div class="article-meta"><span>Vishnu S. Warrier</span><span>09 Jun 2022</span></div>
+      <a class="read-more" target="_blank"
+      href="https://lex-warrier.in/">READ MORE →</a>
+    </article>
+
+  </div>
+</section>
+
+<!-- CONTRACT DRAFTING -->
+<section id="contracts" style="margin-top:55px">
+  <div class="section-heading">
+    <h2>Contract Drafting</h2>
+    <span class="category">PRACTICAL LEGAL SKILLS</span>
+  </div>
+
+  <div class="article-list">
+
+    <div class="list-item">
+      <a target="_blank" href="https://lex-warrier.in/">Drafting Enforceable Contracts: Key Elements and Essential Considerations</a>
+      <span>08 MAY 2023</span>
+    </div>
+
+    <div class="list-item">
+      <a target="_blank" href="https://lex-warrier.in/">Contract Drafting in a Digital Era: Harnessing Technology for Efficient and Secure Agreements</a>
+      <span>08 APR 2023</span>
+    </div>
+
+    <div class="list-item">
+      <a target="_blank" href="https://lex-warrier.in/">Crafting Effective Contract Clauses</a>
+      <span>06 MAR 2023</span>
+    </div>
+
+    <div class="list-item">
+      <a target="_blank" href="https://lex-warrier.in/">Avoiding Common Pitfalls in Contract Drafting</a>
+      <span>08 FEB 2023</span>
+    </div>
+
+  </div>
+</section>
+
+<!-- BLOG -->
+<section id="blog" style="margin-top:55px">
+  <div class="section-heading">
+    <h2>From the Blog</h2>
+  </div>
+
+  <div class="featured-grid">
+
+    <article class="featured-card">
+      <span class="category">INTELLECTUAL PROPERTY</span>
+      <h3>Strategic Imperative of Intellectual Property Management</h3>
+      <p>Intellectual property management and its importance in innovation and business.</p>
+      <a class="read-more" target="_blank" href="https://lex-warrier.in/">READ MORE →</a>
+    </article>
+
+    <article class="featured-card">
+      <span class="category">CONSTITUTIONAL LAW</span>
+      <h3>Religious Freedom and Secularism: Striking a Balance in a Diverse Nation</h3>
+      <p>Examining constitutional values, religious freedom and secularism.</p>
+      <a class="read-more" target="_blank" href="https://lex-warrier.in/">READ MORE →</a>
+    </article>
+
+    <article class="featured-card">
+      <span class="category">EDUCATION LAW</span>
+      <h3>Right to Education in India: Challenges and Opportunities</h3>
+      <p>Exploring legal and policy challenges in the Indian education system.</p>
+      <a class="read-more" target="_blank" href="https://lex-warrier.in/">READ MORE →</a>
+    </article>
+
+  </div>
+</section>
+
+</main>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="container">
+    <h2>Stay Informed. Stay Ahead.</h2>
+    <p>Explore legal developments, research articles and updates from The Lex-Warrier.</p>
+
+    <form onsubmit="subscribe(event)">
+      <input type="email" id="email"
+        placeholder="Enter your email address" required>
+      <button type="submit">SUBSCRIBE</button>
+    </form>
+
+    <p id="message"></p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-grid">
+
+      <div>
+        <h3>THE LEX-WARRIER</h3>
+        <p>
+          An online law journal dedicated to legal research,
+          scholarship, legal education, case analysis and
+          discussion of contemporary legal developments.
+        </p>
+        <p style="margin-top:15px;color:var(--gold)">
+          E-ISSN: 2319-8338
+        </p>
+      </div>
+
+      <div>
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#latest">Latest Articles</a></li>
+          <li><a href="#featured">Featured Stories</a></li>
+          <li><a href="#research">Legal Research</a></li>
+          <li><a href="#briefcase">Brief Case</a></li>
+          <li><a href="#contracts">Contract Drafting</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3>Official Links</h3>
+        <ul>
+          <li><a href="https://lex-warrier.in/" target="_blank">Official Website</a></li>
+          <li><a href="https://lex-warrier.in/" target="_blank">Journal</a></li>
+          <li><a href="https://lex-warrier.in/" target="_blank">Research</a></li>
+          <li><a href="https://lex-warrier.in/" target="_blank">Legal Career</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="copyright">
+      © <span id="year"></span> The Lex-Warrier. E-ISSN 2319-8338.
+      Website demonstration inspired by the original publication.
+    </div>
+  </div>
+</footer>
+
+<script>
+function toggleMenu() {
+  document.getElementById('navLinks')
+    .classList.toggle('active');
+}
+
+document.querySelectorAll('.nav-links a').forEach(link => {
+  link.addEventListener('click', () => {
+    document.getElementById('navLinks')
+      .classList.remove('active');
+  });
+});
+
+function searchArticles(event) {
+  event.preventDefault();
+
+  const query = document.getElementById('globalSearch')
+    .value.toLowerCase().trim();
+
+  const articles = document.querySelectorAll(
+    '.article-card, .featured-card, .list-item'
+  );
+
+  let count = 0;
+
+  articles.forEach(article => {
+    const match = article.innerText.toLowerCase()
+      .includes(query);
+
+    article.style.display = match ? '' : 'none';
+
+    if (match) count++;
+  });
+
+  document.getElementById('noResults').style.display =
+    count === 0 ? 'block' : 'none';
+
+  document.getElementById('latest')
+    .scrollIntoView({behavior:'smooth'});
+}
+
+function subscribe(event) {
+  event.preventDefault();
+
+  const email = document.getElementById('email').value;
+
+  document.getElementById('message').textContent =
+    'Thank you! Your email has been entered: ' + email +
+    '. Connect a newsletter service to activate subscriptions.';
+
+  event.target.reset();
+}
+
+document.getElementById('year').textContent =
+  new Date().getFullYear();
+
+document.getElementById('today').textContent =
+  new Intl.DateTimeFormat('en-IN',{
+    weekday:'long',
+    day:'numeric',
+    month:'long',
+    year:'numeric'
+  }).format(new Date());
+</script>
+
+</body>
+</html>
